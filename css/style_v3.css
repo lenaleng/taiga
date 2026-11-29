@@ -375,6 +375,47 @@ nav ul li ul li a:hover {
     font-size: 1.5rem;
 }
 
+/* Community meetup photo gallery */
+.meetup-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    margin-top: 3rem;
+}
+
+.meetup-gallery a {
+    display: block;
+    aspect-ratio: 4 / 3;
+    border-radius: 18px;
+    overflow: hidden;
+    background: #e7e4dc;
+    box-shadow: 0 8px 24px rgba(25, 54, 42, 0.14);
+}
+
+.meetup-gallery img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.35s ease;
+}
+
+.meetup-gallery a:hover img,
+.meetup-gallery a:focus-visible img {
+    transform: scale(1.025);
+}
+
+.meetup-gallery a:focus-visible {
+    outline: 3px solid var(--primary-color);
+    outline-offset: 4px;
+}
+
+@media (max-width: 900px) {
+    .meetup-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
 /* Footer */
 .site-footer {
     background-color: var(--primary-color);
@@ -817,5 +858,15 @@ nav ul li ul li a:hover {
     .page-title {
         /* Elevate slightly as 5vw is very small natively on phones */
         font-size: 8vw !important; 
+    }
+
+    .meetup-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.65rem;
+        margin-top: 2.25rem;
+    }
+
+    .meetup-gallery a {
+        border-radius: 12px;
     }
 }
