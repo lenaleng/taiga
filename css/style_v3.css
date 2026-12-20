@@ -241,6 +241,9 @@ nav ul li ul li a:hover {
     position: relative;
     z-index: 2;
     display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: calc(100% - 2rem);
     gap: 1.5rem;
     margin-top: 1rem;
 }
@@ -254,6 +257,7 @@ nav ul li ul li a:hover {
     font-size: 1.1rem;
     font-weight: 700;
     text-transform: uppercase;
+    text-align: center;
     text-decoration: none;
     border-radius: 50px;
     letter-spacing: 1px;
