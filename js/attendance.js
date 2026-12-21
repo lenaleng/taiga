@@ -152,9 +152,9 @@
         return prices.length ? Math.min(...prices) : null;
     }
 
-    function hourlyMarkup(amount, qualifier = '') {
+    function hourlyMarkup(amount, qualifier = t('От', 'From')) {
         if (amount == null || !Number.isFinite(amount)) return '';
-        return `<span class="product-hourly">${qualifier || t('От', 'From')} <strong>${money(amount)}</strong> ${t('/ час', '/ hr')}</span>`;
+        return `<span class="product-hourly">${qualifier ? `${qualifier} ` : ''}<strong>${money(amount)}</strong> ${t('/ час', '/ hr')}</span>`;
     }
 
     function productCard(product) {
@@ -310,8 +310,10 @@
                 short: t('Первые лесные приключения, игры и открытия вместе с родителями.', 'First forest adventures, games, and discoveries together with a parent.'),
                 previewDates: `${t('Набираем группу:', 'Group forming:')} ${mommyDateList}`,
                 hourly: mommyHourly,
+                qualifier: '',
                 details: `<p>${t('Первые встречи в лесу для самых маленьких вместе с родителями. Играем, исследуем природу, знакомимся с другими семьями.', 'First forest meetings for our youngest explorers and their parents. Play, discover nature, and meet other families.')}</p>
                     <p><strong>${formatTime(mommy)}</strong><br>${t('Цикл из четырёх занятий по понедельникам. Предварительные даты:', 'A four-session series on Mondays. Provisional dates:')} ${mommyDateList}.</p>
+                    <p>${t('Запись на полный цикл из четырёх занятий.', 'Enrollment is for the full series of four sessions.')}</p>
                     <h3>${t('Стоимость', 'Price')}</h3>
                     ${mommyRates.length ? rateTable(mommyRates) : `<p>${t('Стоимость уточняется. Оставьте заявку, чтобы узнать подробности.', 'Pricing to be confirmed. Contact us for details.')}</p>`}`,
                 action: action('mommy', t('Оставить заявку на Mommy & Me', 'Ask about Mommy & Me'))
