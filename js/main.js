@@ -20,4 +20,25 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         }
     });
+
+    const footer = document.querySelector('.footer-content');
+    if (footer) {
+        const socialLinks = document.createElement('p');
+        socialLinks.className = 'footer-socials';
+        socialLinks.append(document.documentElement.lang === 'ru' ? 'Мы в соцсетях: ' : 'Follow us: ');
+        const profiles = [
+            ['Instagram', 'https://www.instagram.com/taiga.sghool.sf/'],
+            ['Facebook', 'https://www.facebook.com/profile.php?id=61577484653024']
+        ];
+        profiles.forEach(([label, url], index) => {
+            if (index) socialLinks.append(' · ');
+            const link = document.createElement('a');
+            link.href = url;
+            link.target = '_blank';
+            link.rel = 'noopener noreferrer';
+            link.textContent = label;
+            socialLinks.append(link);
+        });
+        footer.append(socialLinks);
+    }
 });

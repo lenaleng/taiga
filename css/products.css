@@ -1,0 +1,242 @@
+.products-section {
+    background: #f0efe6;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+
+.products-heading {
+    margin: 0 auto 2rem;
+    max-width: 750px;
+    text-align: center;
+}
+
+.products-heading h2 {
+    margin-bottom: .75rem;
+}
+
+.products-heading p {
+    color: #686958;
+    font-size: 1.2rem;
+    margin: 0 auto;
+    line-height: 1.5;
+}
+
+#attendance-programs.product-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.4rem;
+    align-items: start;
+}
+
+.product-card {
+    min-width: 0;
+    border-radius: 19px;
+    border: 1px solid rgba(100, 94, 42, .13);
+    background: #fff;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(52, 49, 24, .07);
+}
+
+.product-cover {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.product-cover::-webkit-details-marker {
+    display: none;
+}
+
+.product-cover:focus-visible {
+    outline: 3px solid var(--primary-color);
+    outline-offset: -4px;
+}
+
+.product-photo {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    object-position: 50% 50%;
+    background: #dfe3d4;
+}
+
+.product-dropin .product-photo { object-position: 50% 62%; }
+.product-saturday .product-photo { object-position: 50% 76%; }
+.product-camp .product-photo { object-position: 50% 62%; }
+.product-aftercare .product-photo { object-position: 50% 54%; }
+.product-mommy .product-photo { object-position: 50% 57%; }
+
+.product-cover-copy {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: clamp(1.2rem, 3vw, 1.8rem);
+    min-height: 282px;
+    flex: 1;
+    gap: .65rem;
+    transition: background-color .15s ease;
+}
+
+.product-cover:hover .product-cover-copy,
+.product-card[open] .product-cover-copy {
+    background: #fbfaf6;
+}
+
+.product-title {
+    font-family: var(--font-heading);
+    font-size: clamp(1.6rem, 3.1vw, 2.15rem);
+    line-height: 1.15;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.product-heading-row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: .75rem;
+    width: 100%;
+}
+
+.product-subtitle {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #77775d;
+    line-height: 1.4;
+}
+
+.product-times {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .25rem .85rem;
+    color: #454426;
+    font-size: .99rem;
+    font-weight: 600;
+    margin-top: .1rem;
+}
+
+.product-times span {
+    white-space: nowrap;
+}
+
+.product-short {
+    color: #484940;
+    font-size: 1.05rem;
+    line-height: 1.5;
+}
+
+.product-preview-dates {
+    color: var(--primary-color);
+    font-weight: 600;
+    font-size: .95rem;
+    line-height: 1.4;
+}
+
+.product-hourly {
+    display: inline-flex;
+    gap: .3rem;
+    align-items: baseline;
+    padding: .45rem .75rem;
+    background: #eeece0;
+    border-radius: 8px;
+    color: #615b36;
+    font-size: .96rem;
+    margin-top: .2rem;
+}
+
+.product-hourly strong {
+    color: var(--primary-color);
+    font-family: var(--font-heading);
+    font-size: 1.08rem;
+}
+
+.product-disclosure-icon {
+    display: block;
+    width: 30px;
+    height: 30px;
+    flex: 0 0 auto;
+    margin-top: .15rem;
+    border: 1px solid #b4af91;
+    border-radius: 50%;
+    background: linear-gradient(var(--primary-color), var(--primary-color)) center / 10px 2px no-repeat, linear-gradient(var(--primary-color), var(--primary-color)) center / 2px 10px no-repeat;
+}
+
+.product-card[open] .product-disclosure-icon {
+    background: linear-gradient(var(--primary-color), var(--primary-color)) center / 10px 2px no-repeat;
+}
+
+.product-details {
+    padding: clamp(1.2rem, 3vw, 1.8rem);
+    border-top: 1px solid #e2dfd2;
+    color: var(--text-dark);
+}
+
+.product-details p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin: 0 0 1rem;
+}
+
+.product-details h3 {
+    font-family: var(--font-heading);
+    color: var(--primary-color);
+    font-size: 1.25rem;
+    line-height: 1.3;
+    margin: 1.45rem 0 .65rem;
+}
+
+.product-details h4 {
+    font-family: var(--font-heading);
+    color: var(--primary-color);
+    font-size: 1rem;
+    margin: .85rem 0 .4rem;
+}
+
+.product-rate-group + .product-rate-group {
+    padding-top: .6rem;
+    margin-top: .75rem;
+    border-top: 1px solid #e2dfd2;
+}
+
+.product-details .attendance-rates {
+    font-size: .96rem;
+}
+
+.product-actions {
+    display: flex;
+    flex-direction: column;
+    gap: .65rem;
+    margin-top: 1.4rem;
+}
+
+.product-actions .home-btn {
+    width: 100%;
+}
+
+.products-footer-note {
+    margin: 1.5rem auto 0 !important;
+    text-align: center;
+}
+
+@media (max-width: 760px) {
+    #attendance-programs.product-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1rem;
+    }
+
+    .products-section {
+        padding-top: 3.5rem;
+        padding-bottom: 3.5rem;
+    }
+
+    .product-photo {
+        aspect-ratio: 4 / 3;
+    }
+
+    .product-cover-copy {
+        min-height: 0;
+    }
+
+}

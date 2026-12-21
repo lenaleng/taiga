@@ -17,7 +17,10 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400;500;600;700&family=Inter:wght@400;500&family=Outfit:wght@700;800;900&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="css/style_v3.css?v=11">
+    <link rel="stylesheet" href="css/style_v3.css?v=12">
+    <link rel="stylesheet" href="css/home-formats.css?v=3">
+    <link rel="stylesheet" href="css/products.css?v=2">
+    <link rel="stylesheet" href="css/attendance.css?v=3">
 </head>
 
 <body>
@@ -83,12 +86,12 @@
             <div class="home-container">
                 <h2 id="welcome-title">Добро пожаловать в лесной детский сад Тайга!</h2>
                 <p class="home-lead">Тайга — русскоязычный лесной детский сад для детей от 2 до 6 лет в Golden Gate Park, Сан-Франциско.</p>
+                <p class="trial-intro">На индивидуальной экскурсии вы вместе с ребёнком приходите в Тайгу в обычный день работы детского сада, чтобы познакомиться с нашей программой.</p>
 
                 <div class="home-actions" aria-label="Запись в Тайгу">
                     <a href="https://calendar.app.google/eS9e2gmAqRgpnQWC7" target="_blank" rel="noopener noreferrer" class="home-btn home-btn-primary">Записаться на индивидуальную экскурсию</a>
-                    <a href="https://forms.gle/H1oRPGpKizsGrQk69" target="_blank" rel="noopener noreferrer" class="home-btn home-btn-secondary">Записаться на открытый день 10 января</a>
+                    <a href="https://forms.gle/H1oRPGpKizsGrQk69" target="_blank" rel="noopener noreferrer" class="home-btn home-btn-secondary">Записаться на открытую встречу 10 января</a>
                 </div>
-                <a href="#schedule-and-tuition" class="jump-link">График и стоимость</a>
 
                 <p>Школа Тайга появилась потому, что мы выросли на природе и это было здорово. Мы хотим того же для
                     своих детей и для тех детей, до которых сможем дотянуться. Детство на природе — это способ развить
@@ -97,90 +100,15 @@
             </div>
         </section>
 
-        <section class="home-section home-section-alt" aria-labelledby="formats-title">
+        <section class="home-section home-section-alt products-section" id="schedule-and-tuition" aria-labelledby="products-title">
             <div class="home-container">
-                <p class="section-kicker">Форматы посещения</p>
-                <h2 id="formats-title">Выберите удобную продолжительность дня</h2>
-                <div class="format-grid">
-                    <article class="info-card">
-                        <h3>Полдня</h3>
-                        <p class="card-time">9:00–13:00</p>
-                    </article>
-                    <article class="info-card">
-                        <h3>Полный день</h3>
-                        <p class="card-time">9:00–16:00</p>
-                        <p>Пятница; на понедельник формируется группа.</p>
-                    </article>
-                    <article class="info-card">
-                        <h3>Вторая половина дня</h3>
-                        <p class="card-time">13:00–16:00</p>
-                        <p>Понедельник и пятница.</p>
-                    </article>
-                    <article class="info-card">
-                        <h3>Субботы в Тайге</h3>
-                        <p class="card-time">10:00–14:00</p>
-                        <p>По заранее объявленным датам, ориентировочно два раза в месяц.</p>
-                    </article>
+                <div class="products-heading">
+                    <h2 id="products-title">У каждого своя Тайга</h2>
+                    <p>Выберите формат посещения, который подходит вашей семье.</p>
                 </div>
-            </div>
-        </section>
-
-        <section class="home-section" id="schedule-and-tuition" aria-labelledby="tuition-title">
-            <div class="home-container">
-                <p class="section-kicker">График и стоимость</p>
-                <h2 id="tuition-title">Регулярное посещение</h2>
-                <p>Основная программа проходит с понедельника по пятницу. Можно выбрать полный день с 9:00 до 16:00 или полдня с 9:00 до 13:00.</p>
-
-                <div class="price-grid">
-                    <article class="price-card">
-                        <div>
-                            <h3>Полный день</h3>
-                            <p>9:00–16:00 · Пн–Пт</p>
-                        </div>
-                        <p class="price">$2,520 <span>/ мес.</span></p>
-                    </article>
-                    <article class="price-card">
-                        <div>
-                            <h3>Полдня</h3>
-                            <p>9:00–13:00 · Пн–Пт</p>
-                        </div>
-                        <p class="price">$1,560 <span>/ мес.</span></p>
-                    </article>
-                </div>
-
-                <details class="price-details">
-                    <summary>Неполная неделя</summary>
-                    <div class="part-time-grid">
-                        <div>
-                            <h3>Полный день <span>9:00–16:00</span></h3>
-                            <ul class="rate-list">
-                                <li><span>1 день в неделю</span><strong>$644 / мес.</strong></li>
-                                <li><span>2 дня в неделю</span><strong>$1,180 / мес.</strong></li>
-                                <li><span>3 дня в неделю</span><strong>$1,680 / мес.</strong></li>
-                                <li><span>4 дня в неделю</span><strong>$2,128 / мес.</strong></li>
-                            </ul>
-                        </div>
-                        <div>
-                            <h3>Полдня <span>9:00–13:00</span></h3>
-                            <ul class="rate-list">
-                                <li><span>1 день в неделю</span><strong>$400 / мес.</strong></li>
-                                <li><span>2 дня в неделю</span><strong>$720 / мес.</strong></li>
-                                <li><span>3 дня в неделю</span><strong>$1,020 / мес.</strong></li>
-                                <li><span>4 дня в неделю</span><strong>$1,280 / мес.</strong></li>
-                            </ul>
-                        </div>
-                    </div>
-                </details>
-                <p class="section-note">Все варианты и подробности также доступны на <a href="tuition_ru.html" class="inline-link">странице стоимости</a>.</p>
-            </div>
-        </section>
-
-        <section class="home-section home-section-alt" aria-labelledby="flexible-title">
-            <div class="home-container home-copy-narrow">
-                <p class="section-kicker">Гибкие варианты посещения</p>
-                <h2 id="flexible-title">Тайга в удобном для вашей семьи ритме</h2>
-                <p>Вы можете посещать Тайгу регулярно или выбирать отдельные дни в зависимости от потребностей вашей семьи.</p>
-                <p>Если вы хотите познакомить ребёнка с форматом лесного детского сада, разнообразить его каникулы или просто провести день на природе в компании других детей, вы можете записаться даже на один день при наличии свободных мест.</p>
+                <div id="attendance-programs" class="product-grid"></div>
+                <noscript><p>Для просмотра программ и тарифов включите JavaScript или свяжитесь с нами.</p></noscript>
+                <p class="products-footer-note"><a class="inline-link" href="tuition_ru.html#attendance-calculator">Калькулятор стоимости</a></p>
             </div>
         </section>
 
@@ -189,13 +117,14 @@
                 <div>
                     <p class="section-kicker">Приходите познакомиться</p>
                     <h2 id="visit-title">Остались вопросы или пока не уверены, подходит ли Тайга вашему ребёнку?</h2>
-                    <p>Приходите познакомиться с нами, увидеть, как проходит обычный день в Тайге, пообщаться с педагогами и задать интересующие вас вопросы.</p>
+                    <p>Приглашаем вашу семью на индивидуальную экскурсию во время обычного дня в Тайге. Приходите вместе с ребёнком, чтобы увидеть, как работает наш детский сад, познакомиться с педагогами и задать вопросы.</p>
                     <p>Будем рады познакомиться с вашей семьёй!</p>
                 </div>
                 <div class="home-actions home-actions-left">
                     <a href="https://calendar.app.google/eS9e2gmAqRgpnQWC7" target="_blank" rel="noopener noreferrer" class="home-btn home-btn-primary">Записаться на индивидуальную экскурсию</a>
                     <a href="tel:+16502626646" class="home-btn home-btn-outline">Позвонить</a>
                     <a href="mailto:info@taiga-school.com" class="home-btn home-btn-outline">Написать нам</a>
+                    <a href="https://forms.gle/H1oRPGpKizsGrQk69" target="_blank" rel="noopener noreferrer" class="home-btn home-btn-secondary">Записаться на открытую встречу 10 января</a>
                 </div>
             </div>
         </section>
@@ -221,7 +150,8 @@
                     href="tel:+16502626646">+1 (650) 262 6646</a></p>
         </div>
     </footer>
-    <script src="js/main.js"></script>
+    <script src="js/main.js?v=3"></script>
+    <script src="js/attendance.js?v=6" defer></script>
 </body>
 
 </html>

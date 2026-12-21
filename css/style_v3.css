@@ -452,6 +452,12 @@ nav ul li ul li a:hover {
     text-decoration: underline;
 }
 
+.footer-socials a {
+    color: #fff;
+    text-decoration: underline;
+    text-underline-offset: .2em;
+}
+
 /* Teacher Profiles */
 .teachers-grid {
     display: grid;

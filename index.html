@@ -17,7 +17,10 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400;500;600;700&family=Inter:wght@400;500&family=Outfit:wght@700;800;900&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="css/style_v3.css?v=11">
+    <link rel="stylesheet" href="css/style_v3.css?v=12">
+    <link rel="stylesheet" href="css/home-formats.css?v=3">
+    <link rel="stylesheet" href="css/products.css?v=2">
+    <link rel="stylesheet" href="css/attendance.css?v=3">
 </head>
 
 <body>
@@ -86,12 +89,12 @@
             <div class="home-container">
                 <h2 id="welcome-title">Welcome to Taiga Forest School!</h2>
                 <p class="home-lead">Taiga is a Russian-language forest preschool for children ages 2 to 6 in Golden Gate Park, San Francisco.</p>
+                <p class="trial-intro">Join us with your child for a personal tour during a regular preschool day to get to know Taiga.</p>
 
                 <div class="home-actions" aria-label="Register with Taiga">
                     <a href="https://calendar.app.google/eS9e2gmAqRgpnQWC7" target="_blank" rel="noopener noreferrer" class="home-btn home-btn-primary">Book a Personal Tour</a>
-                    <a href="https://forms.gle/H1oRPGpKizsGrQk69" target="_blank" rel="noopener noreferrer" class="home-btn home-btn-secondary">Register for the January 10 open day</a>
+                    <a href="https://forms.gle/H1oRPGpKizsGrQk69" target="_blank" rel="noopener noreferrer" class="home-btn home-btn-secondary">Register for the January 10 open meetup</a>
                 </div>
-                <a href="#schedule-and-tuition" class="jump-link">Schedule and tuition</a>
 
                 <p>Taiga School came to be because we grew up in nature and it was wonderful. We want the same for our
                     kids and for the kids we can reach. Childhood in nature is a way to develop resilience, physical
@@ -100,59 +103,26 @@
             </div>
         </section>
 
-        <section class="home-section home-section-alt" aria-labelledby="formats-title">
+        <section class="home-section home-section-alt products-section" id="schedule-and-tuition" aria-labelledby="products-title">
             <div class="home-container">
-                <p class="section-kicker">Attendance options</p>
-                <h2 id="formats-title">Choose the day length that works for your family</h2>
-                <div class="format-grid">
-                    <article class="info-card"><h3>Half day</h3><p class="card-time">9:00 AM–1:00 PM</p></article>
-                    <article class="info-card"><h3>Full day</h3><p class="card-time">9:00 AM–4:00 PM</p><p>Friday; a Monday group is currently forming.</p></article>
-                    <article class="info-card"><h3>Afternoon</h3><p class="card-time">1:00–4:00 PM</p><p>Monday and Friday.</p></article>
-                    <article class="info-card"><h3>Saturdays at Taiga</h3><p class="card-time">10:00 AM–2:00 PM</p><p>On announced dates, approximately twice a month.</p></article>
+                <div class="products-heading">
+                    <h2 id="products-title">Find your Taiga</h2>
+                    <p>Choose the program that works for your family.</p>
                 </div>
-            </div>
-        </section>
-
-        <section class="home-section" id="schedule-and-tuition" aria-labelledby="tuition-title">
-            <div class="home-container">
-                <p class="section-kicker">Schedule and tuition</p>
-                <h2 id="tuition-title">Regular attendance</h2>
-                <p>Our core program runs Monday through Friday. Families can choose a full day from 9:00 AM to 4:00 PM or a half day from 9:00 AM to 1:00 PM.</p>
-                <div class="price-grid">
-                    <article class="price-card"><div><h3>Full day</h3><p>9:00 AM–4:00 PM · Mon–Fri</p></div><p class="price">$2,520 <span>/ mo</span></p></article>
-                    <article class="price-card"><div><h3>Half day</h3><p>9:00 AM–1:00 PM · Mon–Fri</p></div><p class="price">$1,560 <span>/ mo</span></p></article>
-                </div>
-                <details class="price-details">
-                    <summary>Part-time week</summary>
-                    <div class="part-time-grid">
-                        <div><h3>Full day <span>9:00 AM–4:00 PM</span></h3><ul class="rate-list">
-                            <li><span>1 day/week</span><strong>$644 / mo</strong></li><li><span>2 days/week</span><strong>$1,180 / mo</strong></li><li><span>3 days/week</span><strong>$1,680 / mo</strong></li><li><span>4 days/week</span><strong>$2,128 / mo</strong></li>
-                        </ul></div>
-                        <div><h3>Half day <span>9:00 AM–1:00 PM</span></h3><ul class="rate-list">
-                            <li><span>1 day/week</span><strong>$400 / mo</strong></li><li><span>2 days/week</span><strong>$720 / mo</strong></li><li><span>3 days/week</span><strong>$1,020 / mo</strong></li><li><span>4 days/week</span><strong>$1,280 / mo</strong></li>
-                        </ul></div>
-                    </div>
-                </details>
-                <p class="section-note">All options and details are also available on our <a href="tuition.html" class="inline-link">tuition page</a>.</p>
-            </div>
-        </section>
-
-        <section class="home-section home-section-alt" aria-labelledby="flexible-title">
-            <div class="home-container home-copy-narrow">
-                <p class="section-kicker">Flexible attendance</p>
-                <h2 id="flexible-title">Taiga at a rhythm that works for your family</h2>
-                <p>You can attend Taiga regularly or choose individual days depending on your family’s needs.</p>
-                <p>If you would like to introduce your child to forest preschool, add variety to a school break, or simply spend a day in nature with other children, you can register for just one day when space is available.</p>
+                <div id="attendance-programs" class="product-grid"></div>
+                <noscript><p>Enable JavaScript to view programs and tuition, or contact us.</p></noscript>
+                <p class="products-footer-note"><a class="inline-link" href="tuition.html#attendance-calculator">Tuition calculator</a></p>
             </div>
         </section>
 
         <section class="home-section" aria-labelledby="visit-title">
             <div class="home-container contact-panel">
-                <div><p class="section-kicker">Come meet us</p><h2 id="visit-title">Still have questions or not sure whether Taiga is right for your child?</h2><p>Come meet us, see what an ordinary day at Taiga looks like, talk with our teachers, and ask any questions you have.</p><p>We would love to meet your family!</p></div>
+                <div><p class="section-kicker">Come meet us</p><h2 id="visit-title">Still have questions or not sure whether Taiga is right for your child?</h2><p>We invite your family for a personal tour during a regular day at Taiga. Come with your child to see how our preschool works, meet our teachers, and ask questions.</p><p>We would love to meet your family!</p></div>
                 <div class="home-actions home-actions-left">
                     <a href="https://calendar.app.google/eS9e2gmAqRgpnQWC7" target="_blank" rel="noopener noreferrer" class="home-btn home-btn-primary">Book a Personal Tour</a>
                     <a href="tel:+16502626646" class="home-btn home-btn-outline">Call</a>
                     <a href="mailto:info@taiga-school.com" class="home-btn home-btn-outline">Email us</a>
+                    <a href="https://forms.gle/H1oRPGpKizsGrQk69" target="_blank" rel="noopener noreferrer" class="home-btn home-btn-secondary">Register for the January 10 open meetup</a>
                 </div>
             </div>
         </section>
@@ -178,7 +148,8 @@
                     href="tel:+16502626646">+1 (650) 262 6646</a></p>
         </div>
     </footer>
-    <script src="js/main.js"></script>
+    <script src="js/main.js?v=3"></script>
+    <script src="js/attendance.js?v=6" defer></script>
 </body>
 
 </html>

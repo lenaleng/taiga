@@ -1,0 +1,67 @@
+{
+  "timeZone": "America/Los_Angeles",
+  "contactEmail": "info@taiga-school.com",
+  "bookingEndpoint": null,
+  "formats": {
+    "half": {
+      "start": "09:00",
+      "end": "13:00",
+      "weekdays": [1, 2, 3, 4, 5],
+      "waitlistWeekdays": [],
+      "regular": [400, 720, 1020, 1280, 1560],
+      "dropin": 110,
+      "camp": [110, 200, 300, 400, 475]
+    },
+    "full": {
+      "start": "09:00",
+      "end": "16:00",
+      "weekdays": [5],
+      "waitlistWeekdays": [1],
+      "regular": [644, 1180, 1680, 2128, 2520],
+      "dropin": 165,
+      "camp": [165, 320, 465, 600, 725]
+    },
+    "afternoon": {
+      "start": "13:00",
+      "end": "16:00",
+      "weekdays": [5],
+      "waitlistWeekdays": [1, 2, 3, 4],
+      "regular": null,
+      "dropin": 85,
+      "camp": [85, 160, 225, 300, 350]
+    }
+  },
+  "saturdays": {
+    "start": "10:00",
+    "end": "14:00",
+    "prices": [110, 200, 300],
+    "minimumPaidParticipants": 4,
+    "registrationDeadline": "18:00",
+    "dates": [
+      {"date": "2027-01-16", "status": "tentative", "remainingPlaces": null},
+      {"date": "2027-01-23", "status": "tentative", "remainingPlaces": null},
+      {"date": "2027-01-30", "status": "tentative", "remainingPlaces": null},
+      {"date": "2027-02-06", "status": "tentative", "remainingPlaces": null},
+      {"date": "2027-02-20", "status": "tentative", "remainingPlaces": null},
+      {"date": "2027-02-27", "status": "tentative", "remainingPlaces": null}
+    ]
+  },
+  "summerCamp": {
+    "start": "08:30",
+    "end": "17:30",
+    "daysPerWeek": 5,
+    "weeklyPrice": 690,
+    "secondWeekDiscountPercent": 10
+  },
+  "mommyAndMe": {
+    "start": "10:00",
+    "end": "12:00",
+    "minimumAge": 1,
+    "dates": ["2027-02-01", "2027-02-08", "2027-02-15", "2027-02-22"],
+    "pricePerSession": 40,
+    "cyclePrice": 160,
+    "status": "tentative"
+  },
+  "closedDates": [],
+  "remainingPlaces": {}
+}

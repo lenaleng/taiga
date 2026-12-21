@@ -1,0 +1,488 @@
+.attendance-section {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+
+#attendance-programs {
+    display: grid;
+    gap: 1.6rem;
+}
+
+.attendance-jumps {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .55rem;
+    margin-bottom: .25rem;
+}
+
+.attendance-jumps a {
+    color: var(--primary-color);
+    border: 1px solid #c7c3a9;
+    background: #fff;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: .95rem;
+    padding: .65rem .9rem;
+}
+
+.attendance-jumps a[href="#program-saturday"] {
+    background: #e3ebd8;
+    color: #394b2b;
+    border-color: #93a37c;
+}
+
+.attendance-jumps a:hover,
+.attendance-jumps a:focus-visible {
+    text-decoration: underline;
+}
+
+.attendance-program {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 2.8rem;
+    padding: clamp(1.35rem, 3.7vw, 2.8rem);
+    background: #fff;
+    border: 1px solid #dedacc;
+    border-radius: 22px;
+    border-top: 6px solid var(--primary-color);
+    box-shadow: 0 8px 24px rgba(52, 49, 24, 0.06);
+}
+
+.attendance-program h3 {
+    font-family: var(--font-body);
+    font-size: clamp(1.75rem, 2.9vw, 2.5rem);
+    line-height: 1.13;
+    color: var(--primary-color);
+    margin: 0 0 1rem;
+    overflow-wrap: anywhere;
+}
+
+.attendance-program h4 {
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    line-height: 1.4;
+    color: var(--primary-color);
+    margin-bottom: .65rem;
+}
+
+.attendance-program p {
+    font-size: 1.04rem;
+    line-height: 1.55;
+}
+
+.program-copy,
+.program-details {
+    min-width: 0;
+}
+
+.program-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: .65rem;
+    margin-top: 1.35rem;
+}
+
+.program-actions button {
+    max-width: 100%;
+}
+
+.program-camp {
+    background: #f1eee3;
+    border-top-color: #8c8541;
+}
+
+.program-saturday {
+    background: #e6ebdc;
+    border: 2px solid #76814c;
+    border-top: 7px solid #56673e;
+}
+
+.program-saturday h3 {
+    color: #3f532c;
+}
+
+.program-saturday .program-details {
+    background: rgba(255, 255, 255, .75);
+    padding: 1.3rem;
+    border-radius: 14px;
+}
+
+.attendance-schedule {
+    display: grid;
+    list-style: none;
+    gap: .65rem;
+    margin: 1.1rem 0 0;
+}
+
+.attendance-schedule li {
+    padding: .65rem .85rem;
+    border-left: 3px solid #a29b67;
+    background: #f7f5ec;
+}
+
+.attendance-schedule strong,
+.attendance-schedule span {
+    display: block;
+}
+
+.attendance-schedule strong {
+    font-size: 1rem;
+    color: var(--primary-color);
+}
+
+.attendance-schedule span {
+    font-size: .92rem;
+    margin-top: .2rem;
+}
+
+.attendance-rates {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    color: var(--text-dark);
+    font-size: .98rem;
+    line-height: 1.4;
+    table-layout: auto;
+}
+
+.attendance-rates thead th {
+    color: #605c4c;
+    font-size: .83rem;
+    font-weight: 600;
+    text-align: left;
+}
+
+.attendance-rates th,
+.attendance-rates td {
+    padding: .7rem 0;
+    border-bottom: 1px solid rgba(100, 94, 42, .19);
+    vertical-align: top;
+}
+
+.attendance-rates tbody th {
+    font-weight: 500;
+    padding-right: .6rem;
+}
+
+.attendance-rates td,
+.attendance-rates th:last-child {
+    text-align: right;
+}
+
+.attendance-rates td {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.attendance-rates tbody tr:last-child > * {
+    border: 0;
+}
+
+.attendance-details {
+    box-shadow: none;
+    margin-top: 1.1rem;
+    border-radius: 10px;
+}
+
+.attendance-details summary {
+    font-size: 1.05rem;
+    padding: .85rem 1rem;
+}
+
+.attendance-details .part-time-grid {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+    gap: 1.15rem;
+}
+
+.attendance-details .part-time-grid h3 {
+    font-size: 1rem;
+    margin-bottom: .2rem;
+}
+
+.attendance-rate-note {
+    color: #6b6656 !important;
+    font-size: .9rem !important;
+    line-height: 1.5 !important;
+    margin: .85rem 0 0 !important;
+}
+
+.attendance-details > .attendance-rate-note {
+    margin: 0 !important;
+    padding: 0 1rem 1rem;
+}
+
+.camp-rate-group + .camp-rate-group {
+    margin-top: 1.15rem;
+    border-top: 1px solid #d9d5c5;
+    padding-top: 1rem;
+}
+
+.saturday-calendar {
+    border-top: 1px solid #c6cbb9;
+    margin-top: 1.1rem;
+    padding-top: 1.1rem;
+}
+
+.saturday-month {
+    margin-top: 1rem;
+}
+
+.saturday-month h4 {
+    text-transform: capitalize;
+    font-size: .95rem;
+}
+
+.saturday-dates {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+}
+
+.saturday-date {
+    padding: .4rem .65rem;
+    border: 1px solid #a6b091;
+    border-radius: 6px;
+    color: #394b2b;
+    background: #f4f6ee;
+    font-weight: 600;
+    font-size: .93rem;
+}
+
+.attendance-condition {
+    padding: .9rem 1rem;
+    border-left: 3px solid #76814c;
+    background: rgba(255, 255, 255, .6);
+    border-radius: 0 8px 8px 0;
+    font-size: .95rem !important;
+}
+
+.attendance-planner {
+    background: white;
+    color: var(--text-dark);
+    border: 1px solid #dedacc;
+    padding: clamp(1rem, 3vw, 2rem);
+    border-radius: 18px;
+}
+
+.planner-fields,
+.booking-personal {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.planner-fields label,
+.booking-personal label {
+    display: flex;
+    flex-direction: column;
+    gap: .4rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #42412e;
+}
+
+.planner-fields label[hidden] {
+    display: none;
+}
+
+.planner-fields select,
+.booking-personal input,
+.booking-personal select,
+.booking-personal textarea {
+    width: 100%;
+    min-width: 0;
+    min-height: 46px;
+    border: 1px solid #aaa58a;
+    border-radius: 8px;
+    padding: .65rem .75rem;
+    font: inherit;
+    font-weight: 400;
+    color: var(--text-dark);
+    background: #fff;
+}
+
+.planner-dates {
+    border: 0;
+    margin: 1.4rem 0 0;
+    min-width: 0;
+}
+
+.planner-dates legend {
+    font-weight: 600;
+    margin-bottom: .6rem;
+}
+
+[data-day-options] {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .45rem;
+}
+
+.attendance-choice {
+    display: flex;
+    align-items: center;
+    gap: .55rem;
+    border: 1px solid #d4d1c0;
+    border-radius: 9px;
+    padding: .6rem .75rem;
+    cursor: pointer;
+    background: #f9f8f2;
+    font-size: .94rem;
+    color: var(--text-dark);
+}
+
+.attendance-choice input {
+    accent-color: var(--primary-color);
+    width: 1.1rem;
+    height: 1.1rem;
+    flex: 0 0 auto;
+}
+
+.attendance-choice:has(input:checked) {
+    background: #e3e2ca;
+    border-color: var(--primary-color);
+}
+
+.attendance-choice.unavailable {
+    opacity: .58;
+    cursor: not-allowed;
+}
+
+.planner-message {
+    font-size: .95rem !important;
+    margin: 1rem 0 !important;
+    line-height: 1.45;
+    color: #5f5b4c !important;
+}
+
+.planner-total {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    padding: 1.3rem;
+    background: #e8e6d6;
+    border-radius: 12px;
+    gap: 1rem;
+}
+
+.planner-total span,
+.planner-total strong {
+    display: block;
+}
+
+.planner-total span {
+    font-size: .9rem;
+    line-height: 1.35;
+    margin-bottom: .35rem;
+}
+
+.planner-total strong {
+    font-family: var(--font-heading);
+    font-size: clamp(1.25rem, 3vw, 1.8rem);
+    color: var(--primary-color);
+    overflow-wrap: anywhere;
+}
+
+.attendance-dialog {
+    width: min(92vw, 760px);
+    max-height: 90vh;
+    border: 1px solid #cbc7b2;
+    border-radius: 20px;
+    padding: clamp(1rem, 3vw, 2rem);
+    margin: auto;
+    background: var(--bg-light);
+    color: var(--text-dark);
+    box-shadow: 0 15px 70px rgba(0, 0, 0, .3);
+}
+
+.attendance-dialog::backdrop {
+    background: rgba(23, 26, 15, .65);
+}
+
+.booking-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.booking-heading h2 {
+    color: var(--primary-color);
+    font-size: clamp(1.6rem, 3vw, 2.25rem);
+    line-height: 1.15;
+}
+
+.booking-close {
+    border: none;
+    background: #e8e6d6;
+    color: var(--primary-color);
+    border-radius: 50%;
+    min-width: 40px;
+    min-height: 40px;
+    cursor: pointer;
+    font-size: 1.8rem;
+    line-height: 1;
+}
+
+.booking-personal {
+    margin-top: 1.2rem;
+}
+
+.booking-notes {
+    grid-column: 1 / -1;
+}
+
+.booking-consent {
+    margin: 1rem 0;
+    align-items: flex-start;
+}
+
+.attendance-dialog button[type="submit"]:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+.booking-feedback {
+    color: var(--primary-color);
+    font-size: .95rem;
+    margin-top: .7rem;
+}
+
+@media (max-width: 800px) {
+    .attendance-program {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+    }
+
+    .program-actions {
+        order: 2;
+    }
+
+    .program-actions .home-btn {
+        width: 100%;
+    }
+
+    .attendance-program .program-copy {
+        display: contents;
+    }
+
+    .attendance-program h3,
+    .attendance-program .program-copy > p {
+        margin-bottom: 0;
+    }
+
+    .planner-fields,
+    .booking-personal {
+        grid-template-columns: 1fr;
+    }
+
+    .planner-total {
+        grid-template-columns: 1fr;
+    }
+}
