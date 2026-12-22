@@ -27,8 +27,8 @@
       "weekdays": [5],
       "waitlistWeekdays": [1, 2, 3, 4],
       "regular": null,
-      "dropin": 85,
-      "camp": [85, 160, 225, 300, 350]
+      "dropin": 60,
+      "camp": [60, 120, 180, 240, 300]
     }
   },
   "saturdays": {

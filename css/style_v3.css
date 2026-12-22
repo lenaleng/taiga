@@ -452,10 +452,30 @@ nav ul li ul li a:hover {
     text-decoration: underline;
 }
 
+.footer-socials {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: .65rem;
+}
+
 .footer-socials a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 44px;
+    height: 44px;
     color: #fff;
-    text-decoration: underline;
-    text-underline-offset: .2em;
+    border-radius: 50%;
+}
+
+.footer-socials a:hover,
+.footer-socials a:focus-visible {
+    background: rgba(255, 255, 255, .18);
+}
+
+.footer-socials svg {
+    display: block;
 }
 
 /* Teacher Profiles */

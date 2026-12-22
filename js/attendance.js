@@ -289,7 +289,7 @@
                 times: [formatTime(afternoon)],
                 short: t('Приходите в Тайгу после обеда! Сейчас по пятницам. Набираем группы на понедельник и другие будние дни.', 'Join us at Taiga in the afternoon! Currently on Fridays. Groups are forming for Mondays and other weekdays.'),
                 hourly: afternoon.dropin / hours(afternoon),
-                qualifier: t('Разово', 'Per visit'),
+                qualifier: '',
                 details: `<p>${t('Приглашаем детей после обеда продолжить день на природе: играть, исследовать лес и общаться с друзьями.', 'Join us in the afternoon for time in nature, play, forest exploration, and friends.')}</p>
                     <p><strong>${formatTime(afternoon)}</strong><br>${t('Сейчас по пятницам. Набираем группы на понедельник и другие будние дни.', 'Currently on Fridays. Groups are forming for Mondays and other weekdays.')}</p>
                     <h3>${t('Стоимость', 'Tuition')}</h3>
