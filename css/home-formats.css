@@ -1,3 +1,44 @@
+/* Homepage cover. */
+.home-hero {
+    justify-content: flex-start;
+    padding-top: clamp(155px, 23vh, 235px);
+}
+
+.home-hero .hero-image {
+    object-position: center 53%;
+}
+
+.home-hero .page-title {
+    line-height: 1.2;
+    text-wrap: balance;
+}
+
+.home-hero .page-title span {
+    letter-spacing: .08em;
+}
+
+@media (max-width: 768px) {
+    .home-hero {
+        height: calc(100svh - 100px);
+        min-height: 460px;
+        padding-top: clamp(48px, 11vh, 90px);
+    }
+
+    .home-hero .hero-image {
+        object-position: 55% 65%;
+    }
+
+    .home-hero .page-title {
+        font-size: clamp(1.75rem, 6.8vw, 2.7rem) !important;
+        letter-spacing: .04em;
+        padding-inline: 1rem;
+    }
+
+    .home-hero .page-title span {
+        letter-spacing: .035em;
+    }
+}
+
 /* Expandable attendance cards on the homepage. */
 .format-grid-expandable {
     align-items: start;
