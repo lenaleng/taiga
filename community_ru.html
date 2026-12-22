@@ -18,6 +18,7 @@
         href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400;500;600;700&family=Inter:wght@400;500&family=Outfit:wght@700;800;900&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="css/style_v3.css?v=13">
+    <link rel="stylesheet" href="css/meetups.css?v=2">
 </head>
 
 <body>
@@ -74,6 +75,7 @@
             <div class="hero-overlay"></div>
             <h1 class="page-title">Встречи</h1>
             <div class="hero-buttons">
+                <a href="#meetup-registration" class="btn btn-primary">Записаться на встречу 10 января</a>
                 <a href="https://calendar.app.google/eS9e2gmAqRgpnQWC7" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Записаться на индивидуальную экскурсию</a>
                 <a href="tel:+16502626646" class="btn btn-secondary">Позвонить нам</a>
                 <a href="mailto:info@taiga-school.com" class="btn btn-secondary">Написать нам</a>
@@ -83,7 +85,7 @@
         <section class="content-section">
             <div class="content-container margin-bottom-lg">
                 <h2>Встречи для родителей с детьми</h2>
-                <p>В первое воскресенье каждого месяца наш лесной детский сад приглашает русскоязычных родителей с
+                <p>Раз в месяц наш лесной детский сад приглашает русскоязычных родителей с
                     детьми на открытые встречи на природе. Они бесплатные, будут кофе и булочки.</p>
                 <p>Детство на природе было у нас, и мы хотим, чтобы оно было и у наших детей. Пока дети свободно
                     играют, исследуют мир вокруг и знакомятся друг с другом, родители могут поближе познакомиться,
@@ -92,19 +94,30 @@
                 <p>Вокруг лесного детского сада мы строим русскоязычное сообщество людей с близкими ценностями и
                     взглядами на детство, и эти встречи как раз для знакомства и общения.</p>
 
-                <h3>Следующая встреча:</h3>
-                <ul>
-                    <li>
-                        <strong>Воскресенье, 6 декабря, 10:30</strong><br>
-                        Golden Gate Park, к востоку от Rose Garden. Ориентиры: овраг и большое бревно.
-                        <a href="https://maps.app.goo.gl/8doSmXPCaS5hy7VP8" class="inline-link" target="_blank"
-                            rel="noopener noreferrer">Точка на карте</a>
-                    </li>
-                </ul>
+                <h3>Ближайшие встречи</h3>
+                <div class="meetup-dates">
+                    <div class="meetup-date"><strong>10 января 2027</strong><span>Воскресенье, 10:30 AM</span></div>
+                    <div class="meetup-date"><strong>7 февраля 2027</strong><span>Воскресенье, 10:30 AM</span></div>
+                </div>
+                <section class="meetup-location" id="meetup-location" aria-labelledby="meetup-location-title">
+                    <h3 id="meetup-location-title">Как нас найти</h3>
+                    <p>Встречаемся в Golden Gate Park, к востоку от Rose Garden. Удобнее всего припарковаться на Fulton Street вдоль парка.</p>
+                    <p>Войдите в парк со стороны пересечения Fulton Street и Funston Avenue, через Rose Garden, и держитесь левее. Слева внизу, в овраге, вы увидите огромное бревно — это наш ориентир. Пройдите ещё немного вперёд по тропинке, и там будет удобный спуск к месту встречи.</p>
+                    <iframe class="meetup-map" title="Точка встречи Тайги в Golden Gate Park"
+                        src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3153.7334821242907!2d-122.470959!3d37.772847!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMzfCsDQ2JzIyLjMiTiAxMjLCsDI4JzE1LjUiVw!5e0!3m2!1sen!2sus!4v1797919814375!5m2!1sen!2sus"
+                        allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                    <p><a href="https://maps.app.goo.gl/8doSmXPCaS5hy7VP8" class="inline-link" target="_blank"
+                        rel="noopener noreferrer">Открыть точку встречи в Google Maps</a></p>
+                </section>
 
-                <p>Зарегистрируйтесь, пожалуйста, в <a href="https://forms.gle/H1oRPGpKizsGrQk69"
-                        class="inline-link" target="_blank" rel="noopener noreferrer">форме</a>, чтобы мы знали,
-                    сколько кофе и угощений подготовить.</p>
+                <section class="meetup-registration" id="meetup-registration" aria-labelledby="meetup-registration-title">
+                    <h3 id="meetup-registration-title">Записаться на встречу</h3>
+                    <p>Выберите дату и заполните форму, пожалуйста, чтобы мы знали, сколько кофе и угощений подготовить.</p>
+                    <iframe class="meetup-form" title="Форма регистрации на открытую встречу Тайги"
+                        src="https://docs.google.com/forms/d/e/1FAIpQLSfH6lxII4Er1jHj622GTypqjJIVQilIq1dZCIJujRaZVWQc4w/viewform?embedded=true"></iframe>
+                    <p class="meetup-form-fallback">Если форма не открывается, <a href="https://forms.gle/H1oRPGpKizsGrQk69"
+                        class="inline-link" target="_blank" rel="noopener noreferrer">откройте её в отдельной вкладке</a>.</p>
+                </section>
 
                 <div class="meetup-gallery" aria-label="Фотографии с открытых встреч Тайги">
                     <a href="photos/community/meetup-group-redwoods.jpg" target="_blank">

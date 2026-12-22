@@ -1,0 +1,72 @@
+.meetup-dates {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    margin: 1rem 0 1.4rem;
+}
+
+.meetup-date {
+    display: flex;
+    flex-direction: column;
+    gap: .4rem;
+    padding: 1.2rem 1.4rem;
+    background: #fff;
+    border: 1px solid #ddd9cb;
+    border-radius: 14px;
+}
+
+.meetup-date strong {
+    color: var(--primary-color);
+    font-family: var(--font-heading);
+    font-size: 1.4rem;
+}
+
+.meetup-location {
+    margin: 2rem 0;
+    scroll-margin-top: 7rem;
+}
+
+.meetup-map {
+    display: block;
+    width: 100%;
+    height: 420px;
+    border: 0;
+    border-radius: 14px;
+    margin: 1rem 0;
+    background: #eeece4;
+}
+
+.meetup-registration {
+    margin-top: 2rem;
+    scroll-margin-top: 7rem;
+}
+
+.meetup-form {
+    display: block;
+    width: 100%;
+    max-width: 760px;
+    height: 2460px;
+    border: 0;
+    border-radius: 14px;
+    margin: 1rem auto 0;
+    background: #fff;
+}
+
+.content-section .meetup-form-fallback {
+    font-size: .95rem;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .meetup-dates {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .meetup-form {
+        height: 2850px;
+    }
+
+    .meetup-map {
+        height: 340px;
+    }
+}

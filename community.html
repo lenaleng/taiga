@@ -18,6 +18,7 @@
         href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400;500;600;700&family=Inter:wght@400;500&family=Outfit:wght@700;800;900&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="css/style_v3.css?v=13">
+    <link rel="stylesheet" href="css/meetups.css?v=2">
 </head>
 
 <body>
@@ -75,6 +76,7 @@
             <div class="hero-overlay"></div>
             <h1 class="page-title">Community</h1>
             <div class="hero-buttons">
+                <a href="#meetup-registration" class="btn btn-primary">Register for the January 10 meetup</a>
                 <a href="https://calendar.app.google/eS9e2gmAqRgpnQWC7" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Book a Personal Tour</a>
                 <a href="tel:+16502626646" class="btn btn-secondary">Call us</a>
                 <a href="mailto:info@taiga-school.com" class="btn btn-secondary">Email us</a>
@@ -84,7 +86,7 @@
         <section class="content-section">
             <div class="content-container margin-bottom-lg">
                 <h2>Meetups for Parents and Children</h2>
-                <p>On the first Sunday of every month, our forest preschool invites Russian-speaking parents and their
+                <p>Once a month, our forest preschool invites Russian-speaking parents and their
                     children to free outdoor meetups. There will be coffee and pastries.</p>
                 <p>We grew up with nature as part of our childhood, and we want the same for our children. While the
                     children play freely, explore the world around them, and get to know one another, parents can connect,
@@ -93,19 +95,30 @@
                 <p>Around our forest preschool, we are building a Russian-speaking community of people who share similar
                     values and views on childhood. These meetups are a place to get to know one another and connect.</p>
 
-                <h3>Next meetup:</h3>
-                <ul>
-                    <li>
-                        <strong>Sunday, December 6, 10:30 AM</strong><br>
-                        In Golden Gate Park, east of Rose Garden. Look for the ravine and a large log.
-                        <a href="https://maps.app.goo.gl/8doSmXPCaS5hy7VP8" class="inline-link" target="_blank"
-                            rel="noopener noreferrer">Map location</a>
-                    </li>
-                </ul>
+                <h3>Upcoming meetups</h3>
+                <div class="meetup-dates">
+                    <div class="meetup-date"><strong>January 10, 2027</strong><span>Sunday, 10:30 AM</span></div>
+                    <div class="meetup-date"><strong>February 7, 2027</strong><span>Sunday, 10:30 AM</span></div>
+                </div>
+                <section class="meetup-location" id="meetup-location" aria-labelledby="meetup-location-title">
+                    <h3 id="meetup-location-title">How to find us</h3>
+                    <p>We meet in Golden Gate Park, east of the Rose Garden. Street parking is available along the park on Fulton Street.</p>
+                    <p>Enter the park through the Rose Garden near the intersection of Fulton Street and Funston Avenue, and keep to the left. Look down into the ravine on your left for a huge fallen log — that's our landmark. Continue a little farther along the path, and you'll find an easy way down to the meeting spot.</p>
+                    <iframe class="meetup-map" title="Taiga meetup location in Golden Gate Park"
+                        src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3153.7334821242907!2d-122.470959!3d37.772847!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMzfCsDQ2JzIyLjMiTiAxMjLCsDI4JzE1LjUiVw!5e0!3m2!1sen!2sus!4v1797919814375!5m2!1sen!2sus"
+                        allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                    <p><a href="https://maps.app.goo.gl/8doSmXPCaS5hy7VP8" class="inline-link" target="_blank"
+                        rel="noopener noreferrer">Open the meeting spot in Google Maps</a></p>
+                </section>
 
-                <p>Please register using <a href="https://forms.gle/H1oRPGpKizsGrQk69"
-                        class="inline-link" target="_blank" rel="noopener noreferrer">this form</a> so we know how much
-                    coffee and how many treats to prepare.</p>
+                <section class="meetup-registration" id="meetup-registration" aria-labelledby="meetup-registration-title">
+                    <h3 id="meetup-registration-title">Register for a meetup</h3>
+                    <p>Please choose a date and fill out the form so we know how much coffee and how many treats to prepare.</p>
+                    <iframe class="meetup-form" title="Taiga open meetup registration form"
+                        src="https://docs.google.com/forms/d/e/1FAIpQLSfH6lxII4Er1jHj622GTypqjJIVQilIq1dZCIJujRaZVWQc4w/viewform?embedded=true"></iframe>
+                    <p class="meetup-form-fallback">If the form does not load, <a href="https://forms.gle/H1oRPGpKizsGrQk69"
+                        class="inline-link" target="_blank" rel="noopener noreferrer">open it in a separate tab</a>.</p>
+                </section>
 
                 <div class="meetup-gallery" aria-label="Photos from Taiga community meetups">
                     <a href="photos/community/meetup-group-redwoods.jpg" target="_blank">
