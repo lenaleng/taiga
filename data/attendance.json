@@ -2,6 +2,7 @@
   "timeZone": "America/Los_Angeles",
   "contactEmail": "info@taiga-school.com",
   "bookingEndpoint": null,
+  "dropinHourlyRate": 25,
   "formats": {
     "half": {
       "start": "09:00",
