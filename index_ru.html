@@ -21,6 +21,7 @@
     <link rel="stylesheet" href="css/home-formats.css?v=4">
     <link rel="stylesheet" href="css/products.css?v=2">
     <link rel="stylesheet" href="css/attendance.css?v=3">
+    <link rel="stylesheet" href="css/home-reviews.css?v=1">
 </head>
 
 <body>
@@ -107,6 +108,37 @@
             </div>
         </section>
 
+        <section class="home-section home-reviews" id="parent-reviews" aria-labelledby="parent-reviews-title">
+            <div class="home-container">
+                <div class="home-reviews-heading">
+                    <h2 id="parent-reviews-title">Отзывы родителей</h2>
+                    <div class="home-reviews-controls">
+                        <button type="button" data-reviews-previous aria-label="Предыдущий отзыв" aria-controls="home-reviews-track">&#8592;</button>
+                        <button type="button" data-reviews-next aria-label="Следующий отзыв" aria-controls="home-reviews-track">&#8594;</button>
+                    </div>
+                </div>
+                <div class="home-reviews-track" id="home-reviews-track" tabindex="0" role="region" aria-label="Отзывы родителей">
+                    <article class="home-review-card">
+                        <blockquote>«Мой ребёнок в итоге с огромным удовольствием оставался там сам, и каждое утро всех торопил, чтобы поскорее поехать в сад».</blockquote>
+                        <cite>Моника, мама воспитанника Тайги</cite>
+                    </article>
+                    <article class="home-review-card">
+                        <blockquote>Почему Тайга? Потому что свежий воздух, много движения и веселья! Реально у них ощущение полной свободы 🤍</blockquote>
+                        <cite>Лика, мама Люси</cite>
+                    </article>
+                    <article class="home-review-card">
+                        <blockquote>Спасибо еще раз за фотки! Какое у детей детство, ах! Как я рада, что нашла вас.</blockquote>
+                        <cite>Аня, мама Марка</cite>
+                    </article>
+                    <article class="home-review-card">
+                        <blockquote>Ребёнок пришел очень грязный и очень довольный хаха!!! Хочет обратно!!! Спасибо вам!</blockquote>
+                        <cite>Вика, мама Лоулена</cite>
+                    </article>
+                </div>
+                <a class="inline-link home-reviews-more" href="reviews_ru.html">Больше отзывов &#8594;</a>
+            </div>
+        </section>
+
         <section class="home-section" aria-labelledby="visit-title">
             <div class="home-container contact-panel">
                 <div>
@@ -147,6 +179,7 @@
     </footer>
     <script src="js/main.js?v=4"></script>
     <script src="js/attendance.js?v=9" defer></script>
+    <script src="js/home-reviews.js?v=1" defer></script>
 </body>
 
 </html>
