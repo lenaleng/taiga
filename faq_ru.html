@@ -19,6 +19,18 @@
         rel="stylesheet">
     <link rel="stylesheet" href="css/style_v3.css?v=13">
     <link rel="stylesheet" href="css/meetups.css?v=2">
+    <style>
+        @media (max-width: 768px) and (orientation: portrait) {
+            .faq-hero .hero-buttons > .btn-primary {
+                translate: 0 calc(-100% - 8vw - 4rem);
+            }
+        }
+        @media (max-width: 350px) and (max-height: 600px) {
+            .faq-hero .hero-buttons > .btn-primary {
+                translate: 0 calc(-100% - 8vw - 3.25rem);
+            }
+        }
+    </style>
 </head>
 
 <body>
@@ -69,7 +81,7 @@
     </header>
 
     <main>
-        <div class="hero fullscreen-bg">
+        <div class="hero fullscreen-bg faq-hero">
             <img src="photos/kids/faq-forest-7425.jpg" alt="Двое детей помогают друг другу в лесу" class="hero-image" fetchpriority="high" style="object-position: center 22%;">
             <div class="hero-overlay"></div>
             <h1 class="page-title">FAQ / Вопросы</h1>
