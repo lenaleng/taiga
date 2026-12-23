@@ -211,6 +211,20 @@
     margin-bottom: 0;
 }
 
+.camp-content .camp-early-bird {
+    padding: 1rem 1.25rem;
+    margin-bottom: 1rem;
+    background: #e9e6d4;
+    border-radius: 12px;
+    color: #454125;
+}
+
+.camp-early-bird strong {
+    color: var(--primary-color);
+    font-family: var(--font-heading);
+    font-weight: 800;
+}
+
 .camp-price {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
