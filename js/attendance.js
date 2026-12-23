@@ -104,6 +104,8 @@
         return (minutes(schedule.end) - minutes(schedule.start)) / 60;
     }
 
+    const dropinPrice = schedule => data.dropinHourlyRate == null ? schedule.dropin : data.dropinHourlyRate * hours(schedule);
+
     function rateTableForFormat(key, mode) {
         const schedule = data.formats[key];
         const prices = mode === 'regular' ? schedule.regular : schedule.camp.slice(0, schedule.weekdays.length);
@@ -119,7 +121,7 @@
     function dropinRows(keys) {
         return keys.map(key => [
             `${formatTitle(key)}<br><small>${availableSchedule(key)}</small>`,
-            money(data.formats[key].dropin)
+            money(dropinPrice(data.formats[key]))
         ]);
     }
 
@@ -231,7 +233,8 @@
                 subtitle: names.dropin,
                 times: weekdayTimes,
                 short: t('Выберите удобный день и присоединитесь к нашим приключениям.', 'Choose a convenient day and join our adventures.'),
-                hourly: minimumHourlyRate(['half', 'full', 'afternoon'], 'dropin'),
+                hourly: data.dropinHourlyRate ?? minimumHourlyRate(['half', 'full', 'afternoon'], 'dropin'),
+                qualifier: data.dropinHourlyRate == null ? undefined : '',
                 details: `<p>${descriptions.dropin}</p>
                     <p>${t('Выберите формат и дату. Посещение возможно при наличии свободных мест. Это полноценный день для ребёнка, в отличие от индивидуальной экскурсии для семьи.', 'Choose a format and date. Attendance is subject to available space. This is a preschool visit for your child, separate from a personal tour for the family.')}</p>
                     <h3>${t('Стоимость за посещение', 'Price per visit')}</h3>
@@ -416,7 +419,9 @@
                     notice = t('Даты предварительные. Окончательное подтверждение после проверки мест и минимального числа участников.', 'Dates are provisional. Final confirmation depends on available space and minimum enrollment.');
                 } else {
                     const schedule = data.formats[chosenFormat];
-                    total = ['dropin', 'aftercare'].includes(key) ? schedule.dropin : schedule.camp[n - 1]; unit = total / n; discount = schedule.dropin * n - total;
+                    total = key === 'dropin' ? dropinPrice(schedule) : key === 'aftercare' ? schedule.dropin : schedule.camp[n - 1];
+                    unit = total / n;
+                    discount = key === 'camp' ? schedule.dropin * n - total : 0;
                 }
             } else if (waiting) notice = t('Группа на выбранный день ещё формируется. Вы можете сообщить нам о своём интересе по электронной почте.', 'A group is still forming for the selected day. Email us if you are interested.');
             else notice = t('Выберите дни или даты для расчёта.', 'Select days or dates to calculate the price.');
