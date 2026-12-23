@@ -21,6 +21,7 @@
     <link rel="stylesheet" href="css/home-formats.css?v=4">
     <link rel="stylesheet" href="css/products.css?v=2">
     <link rel="stylesheet" href="css/attendance.css?v=3">
+    <link rel="stylesheet" href="css/home-reviews.css?v=1">
 </head>
 
 <body>
@@ -111,6 +112,37 @@
             </div>
         </section>
 
+        <section class="home-section home-reviews" id="parent-reviews" aria-labelledby="parent-reviews-title">
+            <div class="home-container">
+                <div class="home-reviews-heading">
+                    <h2 id="parent-reviews-title">Parent reviews</h2>
+                    <div class="home-reviews-controls">
+                        <button type="button" data-reviews-previous aria-label="Previous review" aria-controls="home-reviews-track">&#8592;</button>
+                        <button type="button" data-reviews-next aria-label="Next review" aria-controls="home-reviews-track">&#8594;</button>
+                    </div>
+                </div>
+                <div class="home-reviews-track" id="home-reviews-track" tabindex="0" role="region" aria-label="Parent reviews">
+                    <article class="home-review-card">
+                        <blockquote>“In the end, my child was absolutely delighted to stay there on his own, and every morning he hurried everyone along so we could get to school as soon as possible.”</blockquote>
+                        <cite>Monica, mom of a Taiga preschooler</cite>
+                    </article>
+                    <article class="home-review-card">
+                        <blockquote>Why Taiga? Fresh air, lots of movement and fun! They really have a feeling of complete freedom 🤍</blockquote>
+                        <cite>Lika, Lucy’s mom</cite>
+                    </article>
+                    <article class="home-review-card">
+                        <blockquote>Thank you again for the photos! What a childhood the children are having, ah! I’m so happy I found you.</blockquote>
+                        <cite>Anya, Mark’s mom</cite>
+                    </article>
+                    <article class="home-review-card">
+                        <blockquote>My child came home very dirty and very happy, haha!!! Wants to go back!!! Thank you!</blockquote>
+                        <cite>Vika, Loulen’s mom</cite>
+                    </article>
+                </div>
+                <a class="inline-link home-reviews-more" href="reviews.html">More reviews &#8594;</a>
+            </div>
+        </section>
+
         <section class="home-section" aria-labelledby="visit-title">
             <div class="home-container contact-panel">
                 <div><p class="section-kicker">Come meet us</p><h2 id="visit-title">Still have questions or not sure whether Taiga is right for your child?</h2><p>We invite your family for a personal tour during a regular day at Taiga. Come with your child to see how our preschool works, meet our teachers, and ask questions.</p><p>We would love to meet your family!</p></div>
@@ -146,6 +178,7 @@
     </footer>
     <script src="js/main.js?v=4"></script>
     <script src="js/attendance.js?v=9" defer></script>
+    <script src="js/home-reviews.js?v=1" defer></script>
 </body>
 
 </html>
