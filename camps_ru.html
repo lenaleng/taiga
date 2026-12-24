@@ -18,7 +18,7 @@
         href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400;500;600;700&family=Inter:wght@400;500&family=Outfit:wght@700;800;900&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="css/style_v3.css?v=13">
-    <link rel="stylesheet" href="css/camps.css?v=3">
+    <link rel="stylesheet" href="css/camps.css?v=4">
 </head>
 
 <body>
@@ -69,19 +69,13 @@
     </header>
 
     <main>
-        <div class="hero fullscreen-bg">
-            <picture>
-                <source media="(max-width: 768px)"
-                    srcset="photos/kids/IMG_4034_v_sm.webp 640w, photos/kids/IMG_4034_v_md.webp 1024w, photos/kids/IMG_4034_v_retina.webp 1170w">
-                <img src="photos/kids/IMG_4034_lg.webp"
-                    srcset="photos/kids/IMG_4034_sm.webp 640w, photos/kids/IMG_4034_md.webp 1024w, photos/kids/IMG_4034_retina.webp 1170w, photos/kids/IMG_4034_lg.webp 1920w"
-                    sizes="100vw" alt="Дети в лесном детском саду Тайга исследуют Голден Гейт Парк, Сан-Франциско."
-                    class="hero-image" fetchpriority="high" style="object-position: center 80%;">
-            </picture>
+        <div class="hero fullscreen-bg camp-hero">
+            <img src="photos/camp-2027/camp-16.jpg" alt="Четверо детей сидят на большом бревне в лесу" class="hero-image camp-hero-image" fetchpriority="high">
             <div class="hero-overlay"></div>
             <h1 class="page-title">Летний лагерь 2027</h1>
             <div class="hero-buttons">
-                <a href="https://calendar.app.google/eS9e2gmAqRgpnQWC7" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Записаться на индивидуальную экскурсию</a>
+                <a href="#camp-weeks-title" class="btn btn-primary">Записаться в летний лагерь</a>
+                <a href="https://calendar.app.google/eS9e2gmAqRgpnQWC7" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Записаться на индивидуальную экскурсию</a>
                 <a href="tel:+16502626646" class="btn btn-secondary">Позвонить нам</a>
                 <a href="mailto:info@taiga-school.com" class="btn btn-secondary">Написать нам</a>
             </div>
@@ -100,7 +94,7 @@
                 </section>
 
                 <section aria-labelledby="camp-weeks-title">
-                    <h2 id="camp-weeks-title">Даты лагеря — лето 2027</h2>
+                    <h2 id="camp-weeks-title">Смены 2027</h2>
                     <p>Лагерь проходит с понедельника по пятницу. Можно выбрать одну или несколько из десяти недельных смен.</p>
                     <details class="camp-week-picker">
                         <summary><span>Выбрать недели</span><span class="camp-week-count" data-camp-week-count>Выбрано: 0</span><span class="camp-expand-icon" aria-hidden="true"></span></summary>
@@ -124,9 +118,9 @@
                     <h2 id="camp-gallery-highlights-title">Летний лагерь 2026 в фотографиях</h2>
                     <div class="meetup-gallery" aria-label="Летний лагерь 2026 в фотографиях">
                         <a href="photos/camp-2027/camp-15.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-15.jpg" alt="Дети показывают свои солнечные отпечатки" loading="lazy" decoding="async"></a>
-                        <a href="photos/camp-2027/camp-08.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-08.jpg" alt="Прогулка детей и педагогов по лесной тропе" loading="lazy" decoding="async"></a>
-                        <a href="photos/camp-2027/camp-02.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-02.jpg" alt="Ребёнок внимательно рассматривает обитателей леса на бревне" loading="lazy" decoding="async"></a>
-                        <a href="photos/camp-2027/camp-05.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-05.jpg" alt="Дети бегут по зелёной поляне" loading="lazy" decoding="async"></a>
+                        <a href="photos/camp-2027/camp-11.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-11.jpg" alt="Дети вместе исследуют лесную находку" loading="lazy" decoding="async"></a>
+                        <a href="photos/camp-2027/camp-36.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-36.jpg" alt="Дети и педагог рассматривают огромные листья" loading="lazy" decoding="async"></a>
+                        <a href="photos/camp-2027/camp-37.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-37.jpg" alt="Двое детей бегут по зелёной лужайке" loading="lazy" decoding="async"></a>
                     </div>
                 </section>
 
@@ -170,7 +164,7 @@
 
                 <section aria-labelledby="camp-price-title">
                     <h2 id="camp-price-title">Стоимость и запись</h2>
-                    <p class="camp-early-bird"><strong>Скидка 30%</strong> при бронировании и оплате до 7 февраля 2027 года включительно.</p>
+                    <p class="camp-early-bird"><strong>Скидка 30%</strong> <span>при бронировании и оплате до 7 февраля 2027 года включительно.</span></p>
                     <div class="camp-price">
                         <div><div class="camp-price-value">$690</div><div class="camp-price-label">за неделю основной программы</div></div>
                         <ul><li>Скидка для второго ребёнка — 20%</li><li>Скидка на каждую вторую смену — 10%</li></ul>
@@ -183,26 +177,49 @@
                 <section class="camp-gallery-section " aria-labelledby="camp-gallery-title">
                     <h2 id="camp-gallery-title">Ещё фотографии летнего лагеря 2026</h2>
                     <div class="meetup-gallery" aria-label="Ещё фотографии летнего лагеря 2026">
+                        <a href="photos/camp-2027/camp-34.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-34.jpg" alt="Дети помогают друг другу забраться на пень" loading="lazy" decoding="async"></a>
+                        <a href="photos/camp-2027/camp-02.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-02.jpg" alt="Ребёнок внимательно рассматривает обитателей леса на бревне" loading="lazy" decoding="async"></a>
+                        <a href="photos/camp-2027/camp-42.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-42.jpg" alt="Ребёнок рисует цветными карандашами в лесу" loading="lazy" decoding="async"></a>
+                        <a href="photos/camp-2027/camp-53.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-53.jpg" alt="Ребёнок раскрашивает глиняную поделку" loading="lazy" decoding="async"></a>
+                        <a href="photos/camp-2027/camp-05.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-05.jpg" alt="Дети бегут по зелёной поляне" loading="lazy" decoding="async"></a>
+                        <a href="photos/camp-2027/camp-30.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-30.jpg" alt="Дети рассматривают книгу вместе с педагогом" loading="lazy" decoding="async"></a>
+                        <a href="photos/camp-2027/camp-45.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-45.jpg" alt="Ребёнок наблюдает за художником с мольбертом в лесу" loading="lazy" decoding="async"></a>
                         <a href="photos/camp-2027/camp-01.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-01.jpg" alt="Дети исследуют большой пень среди высоких деревьев" loading="lazy" decoding="async"></a>
+                        <a href="photos/camp-2027/camp-50.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-50.jpg" alt="Дети идут к большому пню на лесной поляне" loading="lazy" decoding="async"></a>
+                        <a href="photos/camp-2027/camp-35.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-35.jpg" alt="Двое детей сидят под низкими ветками" loading="lazy" decoding="async"></a>
+                        <a href="photos/camp-2027/camp-47.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-47.jpg" alt="Дети на лесной тропе за хвойными ветками" loading="lazy" decoding="async"></a>
                         <a href="photos/camp-2027/camp-04.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-04.jpg" alt="Дети играют рядом с цветами и пнём" loading="lazy" decoding="async"></a>
+                        <a href="photos/camp-2027/camp-28.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-28.jpg" alt="Дети играют среди деревьев" loading="lazy" decoding="async"></a>
                         <a href="photos/camp-2027/camp-06.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-06.jpg" alt="Дети помогают друг другу среди веток" loading="lazy" decoding="async"></a>
+                        <a href="photos/camp-2027/camp-46.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-46.jpg" alt="Портрет ребёнка после игры в лесу" loading="lazy" decoding="async"></a>
+                        <a href="photos/camp-2027/camp-40.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-40.jpg" alt="Дети с педагогом у камней в саду" loading="lazy" decoding="async"></a>
                         <a href="photos/camp-2027/camp-07.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-07.jpg" alt="Радостный ребёнок во время игры в лесу" loading="lazy" decoding="async"></a>
+                        <a href="photos/camp-2027/camp-32.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-32.jpg" alt="Дети читают книгу на бревне" loading="lazy" decoding="async"></a>
                         <a href="photos/camp-2027/camp-09.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-09.jpg" alt="Дети лазают по ветвям дерева" loading="lazy" decoding="async"></a>
+                        <a href="photos/camp-2027/camp-41.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-41.jpg" alt="Дети играют среди бамбука" loading="lazy" decoding="async"></a>
                         <a href="photos/camp-2027/camp-10.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-10.jpg" alt="Двое детей помогают друг другу в лесу" loading="lazy" decoding="async"></a>
-                        <a href="photos/camp-2027/camp-11.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-11.jpg" alt="Дети вместе исследуют лесную находку" loading="lazy" decoding="async"></a>
+                        <a href="photos/camp-2027/camp-31.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-31.jpg" alt="Ребёнок играет с веткой и полоской коры" loading="lazy" decoding="async"></a>
                         <a href="photos/camp-2027/camp-12.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-12.jpg" alt="Детский рисунок природы" loading="lazy" decoding="async"></a>
+                        <a href="photos/camp-2027/camp-48.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-48.jpg" alt="Ребёнок показывает раскрашенный картонный шлем" loading="lazy" decoding="async"></a>
+                        <a href="photos/camp-2027/camp-38.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-38.jpg" alt="Дети бегают и делают колесо на лужайке" loading="lazy" decoding="async"></a>
                         <a href="photos/camp-2027/camp-13.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-13.jpg" alt="Дети забираются на дерево" loading="lazy" decoding="async"></a>
+                        <a href="photos/camp-2027/camp-29.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-29.jpg" alt="Педагог читает детям во время обеда в лесу" loading="lazy" decoding="async"></a>
                         <a href="photos/camp-2027/camp-16.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-16.jpg" alt="Дети сидят на большом бревне в лесу" loading="lazy" decoding="async"></a>
+                        <a href="photos/camp-2027/camp-33.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-33.jpg" alt="Дети исследуют большой пень" loading="lazy" decoding="async"></a>
                         <a href="photos/camp-2027/camp-17.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-17.jpg" alt="Ребёнок рассматривает большое растение" loading="lazy" decoding="async"></a>
+                        <a href="photos/camp-2027/camp-55.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-55.jpg" alt="Дети исследуют корни упавшего дерева" loading="lazy" decoding="async"></a>
+                        <a href="photos/camp-2027/camp-39.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-39.jpg" alt="Дети бегут по широкой поляне" loading="lazy" decoding="async"></a>
+                        <a href="photos/camp-2027/camp-49.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-49.jpg" alt="Дети бегут между высокими деревьями" loading="lazy" decoding="async"></a>
                         <a href="photos/camp-2027/camp-18.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-18.jpg" alt="Ребёнок изучает фактуру древесины" loading="lazy" decoding="async"></a>
-                        <a href="photos/camp-2027/camp-19.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-19.jpg" alt="Игра с шишками и землёй" loading="lazy" decoding="async"></a>
+                        <a href="photos/camp-2027/camp-43.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-43.jpg" alt="Цапля у воды среди камышей" loading="lazy" decoding="async"></a>
+                        <a href="photos/camp-2027/camp-44.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-44.jpg" alt="Шмель на сиреневом цветке" loading="lazy" decoding="async"></a>
                         <a href="photos/camp-2027/camp-20.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-20.jpg" alt="Лесная кухня с природными материалами" loading="lazy" decoding="async"></a>
+                        <a href="photos/camp-2027/camp-52.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-52.jpg" alt="Дети в браслетах из цветов играют с землёй" loading="lazy" decoding="async"></a>
                         <a href="photos/camp-2027/camp-21.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-21.jpg" alt="Ребёнок держит форму с землёй и веточками" loading="lazy" decoding="async"></a>
-                        <a href="photos/camp-2027/camp-22.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-22.jpg" alt="Ребёнок показывает свою лесную композицию" loading="lazy" decoding="async"></a>
+                        <a href="photos/camp-2027/camp-54.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-54.jpg" alt="Лесная кухня с игрушечной посудой, вид сверху" loading="lazy" decoding="async"></a>
                         <a href="photos/camp-2027/camp-23.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-23.jpg" alt="Ребёнок исследует длинную веточку" loading="lazy" decoding="async"></a>
+                        <a href="photos/camp-2027/camp-51.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-51.jpg" alt="Дети играют на лесном склоне" loading="lazy" decoding="async"></a>
                         <a href="photos/camp-2027/camp-24.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-24.jpg" alt="Ребёнок в костюме из листьев и веток" loading="lazy" decoding="async"></a>
-                        <a href="photos/camp-2027/camp-25.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-25.jpg" alt="Дети в лесных костюмах играют на поляне" loading="lazy" decoding="async"></a>
-                        <a href="photos/camp-2027/camp-27.jpg" target="_blank" rel="noopener noreferrer"><img src="photos/camp-2027/camp-27.jpg" alt="Ребёнок в лесном костюме из природных материалов" loading="lazy" decoding="async"></a>
                     </div>
                 </section>
             </div>
